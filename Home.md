@@ -1,1 +1,3 @@
-Welcome to the vue-img-enhanced wiki!
+### [Documentation](https://github.com/AlexanderYW/vue-img-enhanced/wiki/Documentation)
+
+### [Development](https://github.com/AlexanderYW/vue-img-enhanced/wiki/Development)
