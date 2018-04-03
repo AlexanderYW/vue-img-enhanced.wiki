@@ -1,4 +1,4 @@
-# Vue img enhanced development
+# Vue img enhanced - Development
 
 ### Launch visual tests
 
