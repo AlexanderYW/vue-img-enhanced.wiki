@@ -65,7 +65,7 @@ Vue.use(VueImg)
 | onprogress    | `progress`      |
 
 ### Element
-| Paramenters     | Type                                    |
+| Attributes      | Type                                    |
 | :-------------- | :---------------------------------------|
 | `src`           | String *required*                       |
 | `blur-src`      | String                                  |
